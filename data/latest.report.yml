@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.5.0"
   latestRelease: "v1.5.0"
   latestPrerelease: "v1.5.0-rc.1"
-  collectedAt: 2026-12-02T23:23:48Z
+  collectedAt: 2026-12-04T01:39:40Z
 timeline:
   created: 2026-04-05
   lastCommit: 2026-12-02
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-10-19
   lastPrerelease: 2026-10-15
 popularity:
-  star: 2297
+  star: 2299
   watcher: 16
   fork: 247
   release: 20
@@ -31,7 +31,7 @@ language:
 totalBytes: 25216258
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
     mergedPR: 13
     openPR: 5
@@ -39,15 +39,15 @@ recent:
     openIssue: 3
     commit: 22
   last60d:
-    since: 2026-10-03
-    release: 3
-    mergedPR: 29
+    since: 2026-10-05
+    release: 2
+    mergedPR: 28
     openPR: 5
     closedIssue: 2
     openIssue: 6
     commit: 36
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 9
     mergedPR: 82
     openPR: 5
@@ -55,15 +55,15 @@ recent:
     openIssue: 10
     commit: 118
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 13
-    mergedPR: 152
+    mergedPR: 148
     openPR: 5
     closedIssue: 22
     openIssue: 11
     commit: 171
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 20
     mergedPR: 224
     openPR: 5
@@ -71,7 +71,7 @@ recent:
     openIssue: 11
     commit: 271
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 20
     mergedPR: 224
     openPR: 5
@@ -87,7 +87,7 @@ total:
   commit: 282
 ---
 path: /home/runner/.x-repo/github.com/atomicstrata/llm-wiki-compiler
-collectedAt: 2026-12-02T23:23:53Z
+collectedAt: 2026-12-04T01:39:47Z
 loc:
   TypeScript:
     code: 333029
