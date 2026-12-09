@@ -14,11 +14,11 @@ x install llm-wiki-compiler
 
 ## Code insight
 
-Total: **366,176** lines of code across **3783** files in the top 5 languages.
+Total: **368,607** lines of code across **3816** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 335,142 | 122,613 | 45,200 | 3652 |
+| TypeScript | 337,573 | 123,221 | 45,556 | 3685 |
 | Json | 20,110 | 0 | 0 | 42 |
 | JavaScript | 7,973 | 4,357 | 1,216 | 71 |
 | Css | 2,407 | 856 | 317 | 16 |
@@ -37,22 +37,22 @@ Total: **366,176** lines of code across **3783** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,311 · **Forks**: 249 · **Open issues**: 47 · **Contributors**: 27
+- **Stars**: 2,313 · **Forks**: 250 · **Open issues**: 47 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 227 · **Open PRs**: 5 · **Closed issues**: 37 · **Open issues**: 10 · **Commits**: 285
+- **Releases**: 20 · **Merged PRs**: 231 · **Open PRs**: 1 · **Closed issues**: 38 · **Open issues**: 9 · **Commits**: 290
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 15 | 5 | 1 | 2 | 24 |
-| last60d | 2026-10-09 | 2 | 25 | 5 | 1 | 5 | 32 |
-| 90d | 2026-09-09 | 9 | 83 | 5 | 6 | 9 | 104 |
-| last180d | 2026-06-11 | 12 | 146 | 5 | 23 | 10 | 163 |
-| 360d | 2025-12-13 | 20 | 227 | 5 | 37 | 10 | 274 |
-| last720d | 2024-12-18 | 20 | 227 | 5 | 37 | 10 | 285 |
+| 30d | 2026-11-09 | 0 | 19 | 1 | 2 | 1 | 27 |
+| last60d | 2026-10-10 | 2 | 28 | 1 | 2 | 4 | 36 |
+| 90d | 2026-09-10 | 9 | 78 | 1 | 7 | 8 | 108 |
+| last180d | 2026-06-12 | 12 | 150 | 1 | 24 | 9 | 167 |
+| 360d | 2025-12-14 | 20 | 231 | 1 | 38 | 9 | 278 |
+| last720d | 2024-12-19 | 20 | 231 | 1 | 38 | 9 | 290 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for llm-wiki-compiler lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:10:56Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:43:51Z._
