@@ -14,13 +14,13 @@ x install llm-wiki-compiler
 
 ## Code insight
 
-Total: **368,607** lines of code across **3816** files in the top 5 languages.
+Total: **371,297** lines of code across **3826** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 337,573 | 123,221 | 45,556 | 3685 |
-| Json | 20,110 | 0 | 0 | 42 |
-| JavaScript | 7,973 | 4,357 | 1,216 | 71 |
+| TypeScript | 338,413 | 123,465 | 45,686 | 3694 |
+| Json | 21,962 | 0 | 0 | 43 |
+| JavaScript | 7,971 | 4,357 | 1,216 | 71 |
 | Css | 2,407 | 856 | 317 | 16 |
 | Python | 127 | 0 | 28 | 2 |
 
@@ -32,27 +32,27 @@ Total: **368,607** lines of code across **3816** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.5.0` (2026-10-19)
-- **Last commit**: 2026-12-08
+- **Latest**: `v1.6.0` (2026-12-10)
+- **Last commit**: 2026-12-10
 
 ## Popularity
 
-- **Stars**: 2,313 · **Forks**: 250 · **Open issues**: 47 · **Contributors**: 28
+- **Stars**: 2,316 · **Forks**: 252 · **Open issues**: 48 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 231 · **Open PRs**: 1 · **Closed issues**: 38 · **Open issues**: 9 · **Commits**: 290
+- **Releases**: 21 · **Merged PRs**: 235 · **Open PRs**: 1 · **Closed issues**: 39 · **Open issues**: 9 · **Commits**: 294
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 19 | 1 | 2 | 1 | 27 |
-| last60d | 2026-10-10 | 2 | 28 | 1 | 2 | 4 | 36 |
-| 90d | 2026-09-10 | 9 | 78 | 1 | 7 | 8 | 108 |
-| last180d | 2026-06-12 | 12 | 150 | 1 | 24 | 9 | 167 |
-| 360d | 2025-12-14 | 20 | 231 | 1 | 38 | 9 | 278 |
-| last720d | 2024-12-19 | 20 | 231 | 1 | 38 | 9 | 290 |
+| 30d | 2026-11-10 | 1 | 23 | 1 | 3 | 1 | 31 |
+| last60d | 2026-10-11 | 3 | 32 | 1 | 3 | 4 | 40 |
+| 90d | 2026-09-11 | 9 | 80 | 1 | 6 | 5 | 112 |
+| last180d | 2026-06-13 | 13 | 153 | 1 | 25 | 9 | 171 |
+| 360d | 2025-12-15 | 21 | 235 | 1 | 39 | 9 | 282 |
+| last720d | 2024-12-20 | 21 | 235 | 1 | 39 | 9 | 294 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for llm-wiki-compiler lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:43:51Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:40:59Z._
