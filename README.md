@@ -37,22 +37,22 @@ Total: **372,484** lines of code across **3841** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,330 · **Forks**: 259 · **Open issues**: 49 · **Contributors**: 32
+- **Stars**: 2,332 · **Forks**: 259 · **Open issues**: 50 · **Contributors**: 32
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 243 · **Open PRs**: 1 · **Closed issues**: 40 · **Open issues**: 9 · **Commits**: 302
+- **Releases**: 21 · **Merged PRs**: 243 · **Open PRs**: 2 · **Closed issues**: 40 · **Open issues**: 10 · **Commits**: 302
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 22 | 1 | 1 | 2 | 32 |
-| last60d | 2026-10-17 | 2 | 35 | 1 | 3 | 2 | 42 |
-| 90d | 2026-09-17 | 8 | 86 | 1 | 7 | 5 | 105 |
-| last180d | 2026-06-19 | 12 | 147 | 1 | 25 | 9 | 171 |
-| 360d | 2025-12-21 | 21 | 243 | 1 | 40 | 9 | 290 |
-| last720d | 2024-12-26 | 21 | 243 | 1 | 40 | 9 | 302 |
+| 30d | 2026-11-17 | 1 | 22 | 2 | 1 | 3 | 32 |
+| last60d | 2026-10-18 | 2 | 35 | 2 | 3 | 3 | 42 |
+| 90d | 2026-09-18 | 8 | 84 | 2 | 7 | 6 | 105 |
+| last180d | 2026-06-20 | 12 | 139 | 2 | 25 | 10 | 171 |
+| 360d | 2025-12-22 | 21 | 243 | 2 | 40 | 10 | 290 |
+| last720d | 2024-12-27 | 21 | 243 | 2 | 40 | 10 | 302 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for llm-wiki-compiler lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:05:34Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:33:35Z._
