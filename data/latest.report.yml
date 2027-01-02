@@ -2,98 +2,98 @@ about:
   description: "The knowledge compiler. Raw sources in, interlinked wiki out. Inspired by Karpathy's LLM Wiki pattern."
   license: MIT
   homepage: https://llmwiki.atomicstrata.ai
-  head: 4daf449
+  head: 9ed24f6
   archived: false
   latestVersion: "v1.8.0"
   latestRelease: "v1.8.0"
   latestPrerelease: "v1.5.0-rc.1"
-  collectedAt: 2027-01-01T07:14:52Z
+  collectedAt: 2027-01-02T06:46:08Z
 timeline:
   created: 2026-04-05
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-02
   lastVersion: 2026-12-29
   lastRelease: 2026-12-29
   lastPrerelease: 2026-10-15
 popularity:
   star: 2362
-  watcher: 16
+  watcher: 15
   fork: 280
   release: 23
   contributor: 46
-  pullRequest: 377
+  pullRequest: 381
   issue: 56
 language:
-  TypeScript: 26466437
+  TypeScript: 26466684
   JavaScript: 683347
   CSS: 114073
   Python: 6805
   HTML: 4946
   Shell: 4716
-totalBytes: 27280324
+totalBytes: 27280571
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 3
-    mergedPR: 98
-    openPR: 9
+    mergedPR: 99
+    openPR: 12
     closedIssue: 5
     openIssue: 4
-    commit: 104
+    commit: 105
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 3
-    mergedPR: 116
-    openPR: 9
+    mergedPR: 117
+    openPR: 12
     closedIssue: 8
     openIssue: 4
-    commit: 127
+    commit: 128
   last90d:
-    since: 2026-10-03
-    release: 6
+    since: 2026-10-04
+    release: 5
     mergedPR: 132
-    openPR: 9
+    openPR: 12
     closedIssue: 11
     openIssue: 6
-    commit: 142
+    commit: 143
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 14
-    mergedPR: 220
-    openPR: 9
+    mergedPR: 221
+    openPR: 12
     closedIssue: 27
     openIssue: 11
-    commit: 255
+    commit: 256
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 23
-    mergedPR: 327
-    openPR: 9
+    mergedPR: 328
+    openPR: 12
     closedIssue: 45
     openIssue: 11
-    commit: 376
+    commit: 377
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 23
-    mergedPR: 327
-    openPR: 9
+    mergedPR: 328
+    openPR: 12
     closedIssue: 45
     openIssue: 11
-    commit: 394
+    commit: 395
 total:
   release: 23
-  mergedPR: 327
-  openPR: 9
+  mergedPR: 328
+  openPR: 12
   closedIssue: 45
   openIssue: 11
-  commit: 394
+  commit: 395
 ---
 path: /home/runner/.x-repo/github.com/atomicstrata/llm-wiki-compiler
-collectedAt: 2027-01-01T07:14:58Z
+collectedAt: 2027-01-02T06:46:14Z
 loc:
   TypeScript:
-    code: 362454
-    comments: 129884
-    blanks: 48906
+    code: 362455
+    comments: 129886
+    blanks: 48907
     files: 4002
   Json:
     code: 22195
@@ -161,9 +161,9 @@ loc:
     blanks: 51
     files: 4
 total:
-  code: 395653
-  comments: 138622
-  blanks: 51538
+  code: 395654
+  comments: 138624
+  blanks: 51539
   files: 4182
 ---
 
